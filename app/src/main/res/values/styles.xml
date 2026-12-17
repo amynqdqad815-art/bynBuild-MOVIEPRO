@@ -1,0 +1,7 @@
+<resources>
+  <style name="Cinema" parent="Theme.Material3.Dark.NoActionBar">
+    <item name="colorPrimary">#E50914</item>
+    <item name="colorOnPrimary">#FFFFFF</item>
+    <item name="android:windowBackground">@android:color/black</item>
+  </style>
+</resources>

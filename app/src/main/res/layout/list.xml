@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:layoutDirection="rtl" android:fitsSystemWindows="true" android:padding="12dp">
+  <ImageView android:id="@+id/cover" android:layout_width="match_parent" android:layout_height="200dp" android:scaleType="centerCrop" android:visibility="gone"/>
+  <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="MOVIE PRO" android:textColor="#E50914" android:textSize="24sp" android:textStyle="bold"/>
+  <TextView android:id="@+id/info" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="5"/>
+  <Button android:id="@+id/resume" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="متابعة المشاهدة" android:visibility="gone"/>
+  <Spinner android:id="@+id/seasons" android:layout_width="match_parent" android:layout_height="48dp" android:visibility="gone"/>
+  <ListView android:id="@+id/items" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>
